@@ -252,7 +252,8 @@ main() {
 	local pr_labels_csv="${INPUT_PR_LABELS:-chore,automation}"
 
 	if [[ -z "$update_command" ]]; then
-		update_command="npx --yes skills@${skills_cli_version} experimental_install -y"
+		# Documented, stable CLI interface; `experimental_install -y` broke when skills 1.11.0 made it a strict `install`.
+		update_command="npx --yes skills@${skills_cli_version} update -p -y"
 	fi
 	[[ -d "$working_directory" ]] || fail "working-directory does not exist: $working_directory"
 
