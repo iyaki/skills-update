@@ -61,3 +61,10 @@ jobs:
               exit 1
               ;;
           esac
+
+      # Real CLI, real lock file: catches contract drift the fake npx above cannot see.
+      - name: Run the action against the real skills CLI (update stage only)
+        uses: ./
+        with:
+          create-commit: "false"
+          create-pr: "false"

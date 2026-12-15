@@ -225,6 +225,8 @@ setup_fake_npx() {
 	local bin_dir="$1"
 	local expected_version="$2"
 	mkdir -p "$bin_dir"
+	# The fake mirrors the documented `skills update` contract: the real CLI rejects any other shape
+	# (`experimental_install -y` broke when skills 1.11.0 turned that alias into a strict `install`).
 	cat >"$bin_dir/npx" <<EOF
 #!/usr/bin/env bash
 set -euo pipefail
@@ -239,24 +241,10 @@ if [[ "\$2" != "skills@${expected_version}" ]]; then
 	exit 1
 fi
 
-case "\${3:-}" in
-experimental_install)
-	if [[ "\${4:-}" != "-y" ]]; then
-		echo "unexpected update command args" >&2
-		exit 1
-	fi
-	;;
-update)
-	if [[ "\${4:-}" != "-p" || "\${5:-}" != "-y" ]]; then
-		echo "unexpected update command args" >&2
-		exit 1
-	fi
-	;;
-*)
-	echo "unexpected update command args" >&2
+if [[ "\${3:-}" != "update" || "\${4:-}" != "-p" || "\${5:-}" != "-y" ]]; then
+	echo "unexpected update command args: \$*" >&2
 	exit 1
-	;;
-esac
+fi
 
 printf '{"updated":true}\n' > skills-lock.json
 EOF

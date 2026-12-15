@@ -114,7 +114,7 @@ The workflow runs in five sequential stages with path safety validation at each 
 ### Behavior notes
 
 - The update stage always runs.
-- If `update-command` is empty, the action uses `npx --yes skills@<skills-cli-version> experimental_install -y`.
+- If `update-command` is empty, the action uses `npx --yes skills@<skills-cli-version> update -p -y`.
 - `working-directory` must exist and be inside a git repository.
 
 > [!IMPORTANT]
@@ -217,7 +217,7 @@ All outputs are strings and can be used in downstream workflow steps.
   uses: iyaki/skills-update@v1
   with:
     github-token: ${{ secrets.GITHUB_TOKEN }}
-    update-command: npx --yes skills@1.2.3 experimental_install -y
+    update-command: npx --yes skills@1.2.3 update -p -y
     create-commit: false
     create-pr: false
 ```
