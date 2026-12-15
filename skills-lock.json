@@ -1,29 +1,32 @@
 {
-  "version": 1,
   "skills": {
     "adr-skill": {
-      "source": "vercel/ai",
-      "sourceType": "github",
+      "computedHash": "f2349216bfb456331d0a73b9d3f8395d4b5d01a531b2152963a008d7ca5257e1",
       "skillPath": "skills/adr-skill/SKILL.md",
-      "computedHash": "99558cced2e3f911adf3b7badb39eee3feb30ba96789aafe09dc8b245b1a160d"
+      "source": "vercel/ai",
+      "sourceType": "github"
     },
     "create-readme": {
-      "source": "github/awesome-copilot",
-      "sourceType": "github",
+      "commit": "ecb02268b515947916b88e818aa253de7cab48e0",
+      "computedHash": "59e7a20cc6e183f31c0161a619b66f96d05656378c1cef886522b6845d33c953",
       "skillPath": "skills/create-readme/SKILL.md",
-      "computedHash": "d0ece1b2164ce1376e4ab6e98d6ac079df3a2a94f5f02224362b6a1ce2516ae9"
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
     },
     "skill-creator": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "2d7f889e6ae93c6c27d699856942c336b5b8644537496987d5571043d059b1dc",
       "skillPath": "skills/skill-creator/SKILL.md",
-      "computedHash": "5ea13a6d9f0d4bb694405d79acd00cadec0d21bb138c4dd10fcf3c500cb835c2"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     },
     "test-driven-development": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "2782702b2cf69ace085ed30d067b6f8bfd2d777ad51770fc5bdae9cb5c1b5c04",
       "skillPath": "skills/test-driven-development/SKILL.md",
-      "computedHash": "3cfe4ebb6fa7288f668d87880d279c8e48f7a92b63415e296857060f5ce22e05"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
