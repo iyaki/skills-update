@@ -52,9 +52,9 @@ assert_contains "run: semgrep ci" "$SECURITY_WORKFLOW"
 
 assert_contains "name: auto-merge dependencies" "$DEPENDABOT_AUTOMERGE_WORKFLOW"
 assert_contains "name: Auto-merge Dependabot PRs" "$DEPENDABOT_AUTOMERGE_WORKFLOW"
-assert_contains "uses: fastify/github-action-merge-dependabot@v3.12.0" "$DEPENDABOT_AUTOMERGE_WORKFLOW"
+assert_contains "uses: fastify/github-action-merge-dependabot@v3.15.0" "$DEPENDABOT_AUTOMERGE_WORKFLOW"
 
-assert_contains "Verification and diagnostics:" "$README_FILE"
+assert_contains "Use these verification and diagnostics commands:" "$README_FILE"
 assert_contains "gh run view <run-id> --log-failed" "$README_FILE"
 
 echo "Marketplace workflow checks passed"
