@@ -1,7 +1,8 @@
 {
   "skills": {
     "adr-skill": {
-      "computedHash": "f2349216bfb456331d0a73b9d3f8395d4b5d01a531b2152963a008d7ca5257e1",
+      "commit": "9a541c6b469b68fa45bb76d90ee1b578adb93abc",
+      "computedHash": "2324c77f85b948594ae762c29a9bc79efd9af0ae05411f90ea22309b53b803df",
       "skillPath": "skills/adr-skill/SKILL.md",
       "source": "vercel/ai",
       "sourceType": "github"
